@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us - TUS Book Club</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Contact Us - TUS Book Club</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="aboutus.html">About Us</a> |
+      <a href="bookofmonth.html">Book of the Month</a> |
+      <a href="photos.html">Photo Gallery</a> |
+      <a href="contactus.html">Contact Us</a> |
+      <a href="usefullinks.html">Useful Links</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="contact-container">
+      <h2>Send Us a Message</h2>
+      <p>Have a question or suggestion? We'd love to hear from you.</p>
+
+      
+      <form action="http://tusprojects.net/rwd-a3-response.php" method="post">
+        <label for="name">Name: *</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" />
+
+        <label for="mobile">Mobile (Irish Number):</label>
+        <input type="text" id="mobile" name="mobile" placeholder="e.g. 0851234567" />
+
+        <label for="email">Email: *</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="email-confirm">Retype Email: *</label>
+        <input type="email" id="email-confirm" name="confirm_email" required />
+
+        <label>Are you a member? *</label>
+        <div class="radio-group">
+          <input type="radio" id="member" name="membership" value="Member" required />
+          <label for="member">Member</label><br />
+
+          <input type="radio" id="nonmember" name="membership" value="Non-Member" required />
+          <label for="nonmember">Non-Member</label>
+        </div>
+
+        <label for="message">Query or Comment: *</label>
+        <textarea id="message" name="comment" required></textarea>
+
+        <button type="submit" class="submit-button">Submit</button>
+      </form>
+
+     <div class="back-home-container">
+  <a href="index.html" class="back-home-button">← Back to Home</a>
+</div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p> 2025 TUS Book Club | Designed by Nathan Cross</p>
+  </footer>
+</body>
+</html>

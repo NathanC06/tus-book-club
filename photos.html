@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Photo Gallery - TUS Book Club</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  
+</head>
+<body>
+
+  <header>
+    <h1>Photo Gallery - TUS Book Club</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="aboutus.html">About Us</a> |
+      <a href="bookofmonth.html">Book of the Month</a> |
+      <a href="photos.html">Photo Gallery</a> |
+      <a href="contactus.html">Contact Us</a> |
+      <a href="usefullinks.html">Useful Links</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="photo-gallery-container">
+      <h2>Moments from Our Club</h2>
+      <p>Here are some pictures from our monthly meetings, book displays, and fun events!</p>
+
+      <div class="slideshow-container">
+        
+        <div class="mySlides active-slide">
+          <img src="images/bookclub1.jpg" alt="Club meeting" style="width:100%" />
+          <div class="caption">Club Meeting - October 2024</div>
+        </div>
+
+       
+        <div class="mySlides">
+          <img src="images/bookclub2.jpg" alt="Book Stand" style="width:100%" />
+
+          <div class="caption">Book Stand in Library</div>
+        </div>
+
+      
+        <div class="mySlides">
+          <img src="images/bookclub3.jpg" alt="Members chatting" style="width:100%" />
+          <div class="caption">Members Discussing Books</div>
+        </div>
+		
+		
+        <div class="mySlides">
+          <img src="images/bookclub4.jpg" alt="Display of Books" style="width:100%" />
+          <div class="caption">Display of Books</div>
+        </div>
+
+         <div class="mySlides">
+          <img src="images/bookclub5.jpg" alt="Library Book Return" style="width:100%" />
+          <div class="caption">Library Book Return</div>
+        </div>
+       
+
+      <div class="arrows-container">
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+
+    </div>
+	
+	<div class="back-home-container">
+  <a href="index.html" class="back-home-button">← Back to Home</a>
+</div>
+	
+	
+  </main>
+  
+
+
+  <footer>
+    <p> 2025 TUS Book Club | Designed by Nathan Cross</p>
+  </footer>
+
+  <script>
+    let slideIndex = 0;
+    const slides = document.querySelectorAll('.mySlides');
+
+    function showSlide(index) {
+      if (index >= slides.length) slideIndex = 0;
+      if (index < 0) slideIndex = slides.length - 1;
+      slides.forEach((slide, i) => {
+        slide.style.display = i === slideIndex ? 'block' : 'none';
+      });
+    }
+
+    function plusSlides(n) {
+      slideIndex += n;
+      showSlide(slideIndex);
+    }
+
+    showSlide(slideIndex);
+  </script>
+
+
+</body>
+</html>
+
+
